@@ -1,0 +1,5 @@
+@for (hero of heroes; track hero.id; let idx = $index) {
+  @if(idx < 4){
+    <button routerLink="/hero" class="buttonsHeroes">{{ getHeroName(idx) }}</button>
+  }
+}

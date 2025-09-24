@@ -1,1 +1,12 @@
 /* You can add global styles to this file, and also import other style files */
+.buttonLinks {
+  font-size: 20px;
+  padding: 10px 20px;
+  background-color: #3c3f3c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  margin: 10px auto; 
+  display: block; 
+}

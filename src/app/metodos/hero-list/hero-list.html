@@ -1,0 +1,9 @@
+@for (hero of heroes; track hero.id; let idx = $index) {
+
+<div class="hero-item">
+  <span class="hero-id">{{idx +1}}</span>
+  <span class="hero-name">{{hero.name}}</span>
+  <button class="delete-btn">x</button>
+</div>
+
+}
