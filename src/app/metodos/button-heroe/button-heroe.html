@@ -1,5 +1,7 @@
 @for (hero of heroes; track hero.id; let idx = $index) {
   @if(idx < 4){
-    <button routerLink="/hero" class="buttonsHeroes">{{ getHeroName(idx) }}</button>
+    <button [routerLink]="['/heroe', hero.id]" class="buttonsHeroes">
+      {{ hero.name }}
+    </button>
   }
 }

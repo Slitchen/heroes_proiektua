@@ -1,0 +1,10 @@
+<button routerLink="/" class="buttonLinks">Home</button>
+<button routerLink="/heroes" class="buttonLinks">Heroes</button>
+
+<form [formGroup]="heroForm" (ngSubmit)="onSubmit()">
+    <label for="idHero">Id: </label>
+    <input type="number" id="idHero" formControlName="id">
+    <label for="nameHero">Name: </label>
+    <input type="text" id="nameHero" formControlName="name">
+    <button type="submit" >Submit</button>
+</form>

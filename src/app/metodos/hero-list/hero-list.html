@@ -1,9 +1,14 @@
 @for (hero of heroes; track hero.id; let idx = $index) {
 
-<div class="hero-item">
-  <span class="hero-id">{{idx +1}}</span>
-  <span class="hero-name">{{hero.name}}</span>
-  <button class="delete-btn">x</button>
+<div class="hero-item" >
+  <span class="hero-id">{{hero.id}}</span>
+  <span class="hero-name" a [routerLink]="['/heroe', hero.id]"> {{hero.name}}</span>
+  <button class="delete-btn" (click)="spliceFunction(idx)">x</button>
 </div>
-
 }
+<br>
+<hr>
+<br>
+
+
+

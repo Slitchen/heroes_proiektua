@@ -15,12 +15,4 @@ export class ButtonHeroe implements OnInit {
   ngOnInit(): void {
     this.heroes = HEROES;
   }
-
-  getHeroName(idx: number) {
-    const hero = this.heroes.find(h => h.id == idx + 1);
-
-    //la ? hace un if else pero resumido
-    const heroName = hero ? hero.name : null;
-    return heroName;
-  }
 }
